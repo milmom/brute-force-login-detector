@@ -4,4 +4,6 @@ def has_burst(ip_times, limit, window):
       last = ip_times[i + limit - 1]
       if (last - first).total_seconds() <= window:
         return True
+      else:
+        return False
       
